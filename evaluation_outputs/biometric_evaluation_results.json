@@ -1,0 +1,190 @@
+{
+  "model_name": "cow_muzzle_embedding_model",
+  "model_path": "d:\\biometric\\refference\\cow_muzzle_embedding_model (1)\\cow_muzzle_embedding_model (1).keras",
+  "embedding_dim": 128,
+  "backbone": "MobileNetV2",
+  "dataset_split_summary": {
+    "train": {
+      "identities": 188,
+      "total_images": 3537,
+      "gallery_images": 1244,
+      "probe_images": 2293
+    },
+    "val": {
+      "identities": 27,
+      "total_images": 480,
+      "gallery_images": 170,
+      "probe_images": 310
+    },
+    "test": {
+      "identities": 53,
+      "total_images": 906,
+      "gallery_images": 323,
+      "probe_images": 583
+    }
+  },
+  "test_type_1_verification": {
+    "train_sample": {
+      "evaluation_type": "1:1 Biometric Verification",
+      "dataset_split": "Training Sample (Seen Identities)",
+      "num_identities": 188,
+      "num_genuine_pairs": 20000,
+      "num_impostor_pairs": 20000,
+      "genuine_sim_mean": 0.9095,
+      "genuine_sim_std": 0.0812,
+      "impostor_sim_mean": 0.2943,
+      "impostor_sim_std": 0.258,
+      "separation_margin": 0.6153,
+      "decidability_d_prime": 3.2176,
+      "roc_auc": 0.9929,
+      "eer": 4.18,
+      "eer_threshold": 0.7274,
+      "tar_at_1pct_far": 85.56,
+      "tar_at_01pct_far": 61.31
+    },
+    "test_sample": {
+      "evaluation_type": "1:1 Biometric Verification",
+      "dataset_split": "Testing Sample (Unseen Identities)",
+      "num_identities": 53,
+      "num_genuine_pairs": 9385,
+      "num_impostor_pairs": 18770,
+      "genuine_sim_mean": 0.9237,
+      "genuine_sim_std": 0.0796,
+      "impostor_sim_mean": 0.2969,
+      "impostor_sim_std": 0.2576,
+      "separation_margin": 0.6268,
+      "decidability_d_prime": 3.2874,
+      "roc_auc": 0.9945,
+      "eer": 3.7,
+      "eer_threshold": 0.7376,
+      "tar_at_1pct_far": 89.46,
+      "tar_at_01pct_far": 77.02
+    }
+  },
+  "test_type_2_closed_set_identification": {
+    "train_sample": {
+      "evaluation_type": "1:N Closed-Set Identification",
+      "dataset_split": "Training Sample (Seen Identities)",
+      "enrolled_gallery_identities": 188,
+      "total_gallery_templates": 1244,
+      "total_probe_queries": 2293,
+      "multi_template_rank1_accuracy": 87.79,
+      "multi_template_rank5_accuracy": 97.56,
+      "multi_template_mrr": 0.9196,
+      "centroid_template_rank1_accuracy": 85.22,
+      "centroid_template_rank5_accuracy": 96.82,
+      "avg_correct_match_similarity": 0.9599,
+      "avg_incorrect_match_similarity": 0.8981,
+      "avg_top1_to_top2_margin": 0.0742
+    },
+    "test_sample": {
+      "evaluation_type": "1:N Closed-Set Identification",
+      "dataset_split": "Testing Sample (Unseen Identities)",
+      "enrolled_gallery_identities": 53,
+      "total_gallery_templates": 323,
+      "total_probe_queries": 583,
+      "multi_template_rank1_accuracy": 93.48,
+      "multi_template_rank5_accuracy": 99.31,
+      "multi_template_mrr": 0.9606,
+      "centroid_template_rank1_accuracy": 91.25,
+      "centroid_template_rank5_accuracy": 99.31,
+      "avg_correct_match_similarity": 0.9618,
+      "avg_incorrect_match_similarity": 0.88,
+      "avg_top1_to_top2_margin": 0.1286
+    }
+  },
+  "test_type_3_open_set_identification": {
+    "test_enrolled_vs_val_impostors": {
+      "evaluation_type": "1:N Open-Set Identification & UNKNOWN Rejection",
+      "dataset_split": "Test Enrolled vs Val Impostor Queries",
+      "operating_threshold": 0.7376,
+      "enrolled_gallery_identities": 53,
+      "enrolled_gallery_templates": 323,
+      "num_genuine_probes": 583,
+      "num_impostor_probes": 480,
+      "total_evaluated_queries": 1063,
+      "correct_identification_rate_DIR": 93.48,
+      "genuine_false_reject_rate_FRR": 0.17,
+      "impostor_correct_reject_rate_CRR": 13.12,
+      "open_set_false_accept_rate_FAR": 86.88,
+      "overall_open_set_accuracy": 57.2,
+      "avg_genuine_max_similarity": 0.9564,
+      "avg_impostor_max_similarity": 0.8092
+    },
+    "train_enrolled_vs_test_impostors": {
+      "evaluation_type": "1:N Open-Set Identification & UNKNOWN Rejection",
+      "dataset_split": "Train Enrolled vs Test Impostor Queries",
+      "operating_threshold": 0.7376,
+      "enrolled_gallery_identities": 188,
+      "enrolled_gallery_templates": 1244,
+      "num_genuine_probes": 2293,
+      "num_impostor_probes": 906,
+      "total_evaluated_queries": 3199,
+      "correct_identification_rate_DIR": 87.79,
+      "genuine_false_reject_rate_FRR": 0.0,
+      "impostor_correct_reject_rate_CRR": 0.11,
+      "open_set_false_accept_rate_FAR": 99.89,
+      "overall_open_set_accuracy": 62.96,
+      "avg_genuine_max_similarity": 0.9523,
+      "avg_impostor_max_similarity": 0.8862
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.5,
+        "DIR": 93.48,
+        "FRR": 0.0,
+        "CRR_unknown_rejection": 0.0,
+        "FAR_open": 100.0,
+        "overall_accuracy": 51.27
+      },
+      {
+        "threshold": 0.55,
+        "DIR": 93.48,
+        "FRR": 0.0,
+        "CRR_unknown_rejection": 0.0,
+        "FAR_open": 100.0,
+        "overall_accuracy": 51.27
+      },
+      {
+        "threshold": 0.6,
+        "DIR": 93.48,
+        "FRR": 0.0,
+        "CRR_unknown_rejection": 0.0,
+        "FAR_open": 100.0,
+        "overall_accuracy": 51.27
+      },
+      {
+        "threshold": 0.62,
+        "DIR": 93.48,
+        "FRR": 0.0,
+        "CRR_unknown_rejection": 0.0,
+        "FAR_open": 100.0,
+        "overall_accuracy": 51.27
+      },
+      {
+        "threshold": 0.65,
+        "DIR": 93.48,
+        "FRR": 0.0,
+        "CRR_unknown_rejection": 1.25,
+        "FAR_open": 98.75,
+        "overall_accuracy": 51.83
+      },
+      {
+        "threshold": 0.7,
+        "DIR": 93.48,
+        "FRR": 0.0,
+        "CRR_unknown_rejection": 4.58,
+        "FAR_open": 95.42,
+        "overall_accuracy": 53.34
+      },
+      {
+        "threshold": 0.75,
+        "DIR": 93.48,
+        "FRR": 0.17,
+        "CRR_unknown_rejection": 18.12,
+        "FAR_open": 81.88,
+        "overall_accuracy": 59.45
+      }
+    ]
+  }
+}

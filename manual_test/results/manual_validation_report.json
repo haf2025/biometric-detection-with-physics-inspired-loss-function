@@ -1,0 +1,59 @@
+{
+  "dataset": "d:\\biometric\\manual_test\\sample_dataset",
+  "counts": {
+    "enrolled_cows": 10,
+    "known_probes": 30,
+    "pre_unknown_probes": 15,
+    "newly_enrolled_cows": 2,
+    "new_cow_probes": 6,
+    "perm_unknown_probes": 9
+  },
+  "model1_ref": {
+    "closed_set_rank1_pct": 100.0,
+    "closed_set_rank5_pct": 100.0,
+    "avg_top1_top2_margin": 0.197,
+    "open_set_DIR_pct": 96.67,
+    "open_set_FRR_pct": 3.33,
+    "open_set_MisID_pct": 0.0,
+    "open_set_CRR_unknown_rej_pct": 100.0,
+    "open_set_FAR_pct": 0.0,
+    "open_set_overall_acc_pct": 97.78,
+    "post_enroll_new_cow_rank1_pct": 100.0,
+    "post_enroll_new_cow_DIR_pct": 100.0,
+    "post_enroll_perm_unknown_CRR_pct": 100.0,
+    "avg_latency_ms": 66.87
+  },
+  "model2_colab": {
+    "closed_set_rank1_pct": 100.0,
+    "closed_set_rank5_pct": 100.0,
+    "avg_top1_top2_margin": 0.4356,
+    "open_set_DIR_pct": 100.0,
+    "open_set_FRR_pct": 0.0,
+    "open_set_MisID_pct": 0.0,
+    "open_set_CRR_unknown_rej_pct": 100.0,
+    "open_set_FAR_pct": 0.0,
+    "open_set_overall_acc_pct": 100.0,
+    "post_enroll_new_cow_rank1_pct": 100.0,
+    "post_enroll_new_cow_DIR_pct": 100.0,
+    "post_enroll_perm_unknown_CRR_pct": 100.0,
+    "avg_latency_ms": 24.73
+  },
+  "blur_quality_gate_test": [
+    {
+      "image": "cattle_5803_DSCF7181.jpg",
+      "passed": false,
+      "lap_var": 7.74,
+      "reasons": [
+        "blurry (lap_var=7.74 < 15.0)"
+      ]
+    },
+    {
+      "image": "cattle_9736_DSCF8527.jpg",
+      "passed": false,
+      "lap_var": 3.0,
+      "reasons": [
+        "blurry (lap_var=3.00 < 15.0)"
+      ]
+    }
+  ]
+}

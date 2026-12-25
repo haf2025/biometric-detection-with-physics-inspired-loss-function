@@ -1,0 +1,57 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Raw datasets & compressed archives
+BeefCattle_Muzzle_Individualized/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Excluded local experiments, legacy reference weights & temporary files
+refference/
+pi-mobilnet/
+colab_training/
+best_physics_model.pth
+ACFrOgADl_*.pdf
+_validation_db_tmp/
+_demo_tmp_db/
+_my_results/
+_custom_results/
+tmp/
+temp/
+
+# Logs
+*.log
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Note: tracked intentionally in this repo:
+#   - colab_model/best_disjoint_cosface_physics.pth (9.35 MB FP32 checkpoint)
+#   - manual_test/sample_dataset/ (93 curated test images)
+#   - manual_test/db/ & manual_test/results/
+#   - docs/ (guides + PDFs), dataset_splits/, evaluation_outputs/

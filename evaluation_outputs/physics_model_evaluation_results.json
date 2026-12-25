@@ -1,0 +1,64 @@
+{
+  "model_name": "physics_inspired_mobilenet",
+  "checkpoint": "d:\\biometric\\pi-mobilnet\\checkpoints\\best_physics_model.pth",
+  "checkpoint_epoch": 12,
+  "verification": {
+    "train": {
+      "dataset_split": "Training Sample (Seen)",
+      "genuine_sim_mean": 0.6288,
+      "genuine_sim_std": 0.2026,
+      "impostor_sim_mean": 0.0851,
+      "impostor_sim_std": 0.1721,
+      "separation_margin": 0.5437,
+      "decidability_d_prime": 2.8932,
+      "roc_auc": 0.9642,
+      "eer": 8.93,
+      "eer_threshold": 0.3196,
+      "tar_at_1pct_far": 79.92
+    },
+    "test": {
+      "dataset_split": "Testing Sample (Unseen)",
+      "genuine_sim_mean": 0.6921,
+      "genuine_sim_std": 0.1857,
+      "impostor_sim_mean": 0.0627,
+      "impostor_sim_std": 0.1691,
+      "separation_margin": 0.6294,
+      "decidability_d_prime": 3.5443,
+      "roc_auc": 0.9798,
+      "eer": 6.28,
+      "eer_threshold": 0.3289,
+      "tar_at_1pct_far": 87.77
+    }
+  },
+  "closed_set": {
+    "train": {
+      "dataset_split": "Training Sample (Seen)",
+      "enrolled_identities": 188,
+      "num_probes": 2293,
+      "rank1_accuracy": 85.48,
+      "rank5_accuracy": 90.75,
+      "mrr": 0.8815,
+      "avg_margin": 0.1875
+    },
+    "test": {
+      "dataset_split": "Testing Sample (Unseen)",
+      "enrolled_identities": 53,
+      "num_probes": 583,
+      "rank1_accuracy": 93.65,
+      "rank5_accuracy": 97.43,
+      "mrr": 0.9525,
+      "avg_margin": 0.2858
+    }
+  },
+  "open_set": {
+    "dataset_split": "Test Enrolled vs Val Impostor",
+    "operating_threshold": 0.3289,
+    "DIR": 93.65,
+    "FRR": 0.17,
+    "CRR_unknown_rejection": 1.46,
+    "FAR_open": 98.54,
+    "overall_accuracy": 52.02,
+    "avg_genuine_max_sim": 0.7651,
+    "avg_impostor_max_sim": 0.4916
+  }
+}

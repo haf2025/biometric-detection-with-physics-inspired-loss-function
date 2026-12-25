@@ -1,0 +1,30 @@
+{
+  "total_identities": 268,
+  "total_images": 4923,
+  "splits": {
+    "train": {
+      "identities": 188,
+      "total_images": 3537,
+      "gallery_images": 1244,
+      "probe_images": 2293
+    },
+    "val": {
+      "identities": 27,
+      "total_images": 480,
+      "gallery_images": 170,
+      "probe_images": 310
+    },
+    "test": {
+      "identities": 53,
+      "total_images": 906,
+      "gallery_images": 323,
+      "probe_images": 583
+    }
+  },
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.20000000000000004
+  },
+  "seed": 42
+}

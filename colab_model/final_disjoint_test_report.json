@@ -1,0 +1,22 @@
+{
+  "checkpoint": "best_disjoint_cosface_physics.pth",
+  "unseen_test_cattle": 53,
+  "raw_1to1": {
+    "rank1": 98.11,
+    "rank5": 98.63,
+    "auc": 97.67,
+    "eer": 7.31
+  },
+  "template_1toN": {
+    "rank1": 93.48,
+    "rank5": 95.03,
+    "auc": 98.87,
+    "eer": 5.42
+  },
+  "top2_snorm_1toN": {
+    "rank1": 94.51,
+    "rank5": 99.31,
+    "auc": 99.67,
+    "eer": 1.42
+  }
+}
